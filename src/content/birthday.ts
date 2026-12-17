@@ -56,7 +56,7 @@ export const content = {
     greeting: "Dear Laiba,",
     paragraphs: [
       "Happyyy birthdayyy! 🎂 I really wanted to do something achi sii lekin zara se masly walii baat thi, so instead of just a text at midnight, I made you a cuutuu corner of the internet.",
-      "I hope is saal ap bohttt zyadaaa kuch ho jao aur. I hope. I hope jo bhi chaho jesa bhi chaho woi ho jaye aur ap hameshaa yayyy yayyy krti raho aur mstii maii muje batoo aur mai bhi khushh apny bachooon k liye",
+      "I hope is saal ap bohttt zyadaaa kuch ho jao aur. I hope jo bhi chaho jesa bhi chaho woi ho jaye aur ap hameshaa yayyy yayyy krti raho aur mstii maii muje batoo aur mai bhi khushh apny bachooon k liye",
       "You're one of those rare people who makes ordinary days feel soo khoobsoorat. You listen properly, you laugh at the right moments (and sometimes the wrong ones 😭), and you somehow always know what to say.",
       "Thank you for being exactly who you are. Never change... aiii samajj?,Mmmwaaahhhh💗",
     ],
