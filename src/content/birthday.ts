@@ -10,7 +10,7 @@
  */
 
 export const content = {
-  herName: "Lalaaa",
+  herName: "Lalaaaa",
   fromName: "Umar",
 
   /** Midnight at the start of her birthday, Islamabad time (UTC+5). */
@@ -20,7 +20,7 @@ export const content = {
 
   welcome: {
     eyebrow: "For yaa",
-    line: "Someone very special has a birthday today...",
+    line: "Someone very veryy special has a birthday today...",
     button: "Opennn itt 🎁",
     returningLine:
       "WAITTT 😭 You're back again to see your surprise?? Khairrr, let's gooo! 💗",
@@ -32,7 +32,7 @@ export const content = {
       "Oyeee, you're {delay} early! Patience was never your thing 👀... khairr, since you're already here, come in. 💗",
     onTime:
       "Exactly at midnight?!jeoo Punctual, I'm impressed. Your little surprise was waiting right here for you. 💗",
-    late: "Madammm, {delay} late?? 😭 But khairrr, you're forgiven. This little surprise was waiting for you! 💗",
+    late: "Madammm, {delay} late?? koi msly wali baat nai haii....abhi tou start huwaa birthdayy, khairrr, Come in! 💗",
     veryLate:
       "{delay} late, Madam?! 😭 koi msly wali baat nai haii....abhi tou start huwaa birthdayy, khairrr, Come in! 💗",
     button: "Okay okayy, show me 🥺",
@@ -110,10 +110,10 @@ export const content = {
 
   finale: {
     teaser: "One last thing…",
-    button: "Tap it sohniyee ✨",
+    button: "Kr do tap khair hai ✨",
     heading: "Happy Birthday, Laibaaaa cutuuu chunnuu munuuu",
     message:
-      "I hope this lill corner of the internet made you smile. You deserve all the happiness in the world. 💗",
+      "Muje umeed haii k ap ko thoraaa sa acha laga hoye ga, agar nai b laga tou ap tou itni extra pyarii c ho tou ap ka koi loss e nai hai. Ye parh k aik smile wali photo bhej dena.Bakii Mazyy kr bachyy tera din haii💗",
     signOff: "With love,",
     replay: "Watch it all again",
     heartTaps: ["💗", "You're loved!", "Still your birthday 🎂", "Okay stop poking me 😭"],
