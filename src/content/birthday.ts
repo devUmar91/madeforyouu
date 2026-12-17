@@ -23,7 +23,7 @@ export const content = {
     line: "Someone very veryy special has a birthday today...",
     button: "Opennn itt 🎁",
     returningLine:
-      "WAITTT 😭 You're back again to see your surprise?? Khairrr, let's gooo! 💗",
+      "Wapis dekhh lo cutiee khair ho gaiii 😭! 💗",
     returningButton: "Let's gooo 💗",
   },
 
